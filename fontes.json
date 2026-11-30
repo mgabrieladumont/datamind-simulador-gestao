@@ -1,0 +1,121 @@
+{
+  "consultado_em": "21/11/2026",
+  "parametros": {
+    "salario_base": {
+      "tipo": "Referência publicada",
+      "valor": "R$ 10.468,37",
+      "nota": "Salário-base CLT de cientista de dados usado como referência. Fonte: 05/11/2026.",
+      "url": "https://www.salario.com.br/profissao/cientista-de-dados-data-scientist/",
+      "fonte": "Portal Salário / CAGED"
+    },
+    "licenca_bi": {
+      "tipo": "Preço publicado",
+      "valor": "R$ 80,20",
+      "nota": "Por consultor/mês, contratação anual pelo pico da equipe. Sem impostos ou licenças de clientes.",
+      "url": "https://www.microsoft.com/pt-br/power-platform/products/power-bi/pricing",
+      "fonte": "Microsoft"
+    },
+    "workspace": {
+      "tipo": "Preço publicado",
+      "valor": "R$ 49,00",
+      "nota": "Business Starter flexível: uma conta por consultor e desenvolvedor.",
+      "url": "https://knowledge.workspace.google.com/admin/billing/compare-flexible-and-annual-fixed-term-payment-plans",
+      "fonte": "Google Workspace"
+    },
+    "hospedagem": {
+      "tipo": "Preço publicado",
+      "valor": "R$ 129,99",
+      "nota": "Cloud Startup: mensal equivalente da renovação de 48 meses, sem impostos. Apenas hospedagem web.",
+      "url": "https://www.hostinger.com/br/hospedagem-cloud",
+      "fonte": "Hostinger"
+    },
+    "receita_base": {
+      "tipo": "Premissa do cenário",
+      "valor": "R$ 10.500,00",
+      "nota": "Base estimada: 15 assinaturas de R$ 700."
+    },
+    "preco_referencia": {
+      "tipo": "Plano de negócios",
+      "valor": "R$ 700,00",
+      "nota": "Preço do plano Pro da DataMind AI."
+    },
+    "propaganda_referencia": {
+      "tipo": "Premissa do cenário",
+      "valor": "R$ 800,00",
+      "nota": "Orçamento mensal de referência."
+    },
+    "consultores_referencia": {
+      "tipo": "Premissa do cenário",
+      "valor": "1",
+      "nota": "Equipe de referência para o efeito comercial."
+    },
+    "horas_consultor": {
+      "tipo": "Premissa operacional",
+      "valor": "120 horas",
+      "nota": "Horas mensais disponíveis para atendimento, descontadas as demais atividades."
+    },
+    "horas_cliente": {
+      "tipo": "Premissa operacional",
+      "valor": "8 horas",
+      "nota": "Esforço médio de atendimento por cliente/mês."
+    },
+    "limite_extra": {
+      "tipo": "Premissa operacional",
+      "valor": "20 horas",
+      "nota": "Limite mensal de horas extras por consultor."
+    },
+    "adicionais_pct": {
+      "tipo": "Estimativa de planejamento",
+      "valor": "30%",
+      "nota": "Provisão estimada sobre salários; não representa encargos legais completos."
+    },
+    "custo_extra": {
+      "tipo": "Estimativa de planejamento",
+      "valor": "R$ 75,00",
+      "nota": "Estimativa arredondada: R$ 49,85/h × 1,5."
+    },
+    "custo_servico_pct": {
+      "tipo": "Regra do modelo",
+      "valor": "20%",
+      "nota": "Processamento e serviços variáveis. Pessoal, licenças e hospedagem são separados."
+    },
+    "fixos": {
+      "tipo": "Estimativa de planejamento",
+      "valor": "R$ 1.000,00",
+      "nota": "Administração, excluindo pessoal, licenças e hospedagem."
+    },
+    "salario_desenvolvedor": {
+      "tipo": "Referência publicada",
+      "valor": "R$ 6.103,56",
+      "nota": "Salário-base CLT de programador de sistemas. Fonte: 05/11/2026.",
+      "url": "https://www.salario.com.br/profissao/programador-de-sistemas-de-informacao-cbo-317110/",
+      "fonte": "Portal Salário / CAGED"
+    }
+  },
+  "decisoes": {
+    "desenvolvedores": {
+      "tipo": "Premissa de equipe",
+      "valor": "1",
+      "nota": "Quantidade inicial de desenvolvedores, editável nas decisões de cada mês."
+    }
+  },
+  "parametros_base": {
+    "receita_base": 65000,
+    "preco_referencia": 1000,
+    "propaganda_referencia": 6000,
+    "consultores_referencia": 2,
+    "horas_consultor": 160,
+    "horas_cliente": 2,
+    "limite_extra": 10,
+    "custo_extra": 42,
+    "custo_servico_pct": 18,
+    "fixos": 1000,
+    "salario_base": 8500,
+    "adicionais_pct": 20,
+    "licenca_bi": 80.2,
+    "workspace": 49,
+    "hospedagem": 129.99,
+    "salario_desenvolvedor": 7000
+  },
+  "observacao": "Parâmetros-base definidos pelo usuário. As referências documentadas são histórico de pesquisa."
+}

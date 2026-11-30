@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Dados que não podem ser publicados
+data/*
+!data/README.md
+*.sqlite3
+
+# Sistema
+.DS_Store
+Thumbs.db

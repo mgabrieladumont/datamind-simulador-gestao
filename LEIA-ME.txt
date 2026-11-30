@@ -1,0 +1,90 @@
+DATAMIND AI — SIMULADOR DE GESTÃO DE SERVIÇOS DE DADOS
+
+COMO EXECUTAR
+Extraia toda a pasta do ZIP. Com Python 3 instalado, execute Iniciar.cmd.
+Mantenha a janela do servidor aberta enquanto utilizar o navegador. Não abra index.html diretamente.
+Os cenários ficam no banco SQLite local. Para encerrar, use Ctrl+C na janela do servidor.
+
+DECISÕES
+O modo “Aplicar aos 12 meses” repete os valores mensais por todo o ano.
+“Personalizar por mês” permite variar as decisões. Valores monetários são mensais.
+Preço: assinatura mensal por cliente equivalente, inicialmente R$ 700 (plano Pro).
+Propaganda: investimento mensal em divulgação.
+Consultores: pessoas que vendem e atendem.
+Desenvolvedores: equipe mensal de construção e manutenção da plataforma.
+Capacidade planejada: máximo de clientes que se pretende atender por mês; não garante vendas.
+
+EQUIPE PADRÃO
+1 consultor para vendas e atendimento; 2 desenvolvedores para a plataforma.
+Quantidade de desenvolvedores definida nas decisões mensais; salário nos parâmetros.
+Salários = quantidade × valor individual, sem duplicação entre categorias.
+Desenvolvedores não aumentam automaticamente a capacidade de atendimento.
+
+DEMANDA E CAPACIDADE
+Efeito preço = (preço de referência − preço escolhido) / preço de referência.
+Efeito propaganda = (propaganda escolhida − referência) / referência.
+Efeito consultores = (quantidade escolhida − referência) / referência.
+Receita potencial = máximo entre zero e faturamento-base × (1 + soma dos efeitos).
+Demanda = receita potencial / preço. É uma resposta do modelo, não uma previsão estatística.
+Capacidade normal = consultores × horas produtivas / horas por cliente.
+Capacidade total inclui o limite de horas extras por consultor.
+Clientes atendidos = menor valor entre demanda, capacidade planejada e capacidade total.
+Horas extras = máximo entre zero e horas necessárias ao atendimento − horas normais.
+Clientes não atendidos = demanda − clientes atendidos.
+Saldo de capacidade = capacidade normal − demanda; negativo indica insuficiência.
+Saldo planejado = capacidade planejada − demanda.
+Excesso planejado = máximo entre zero e capacidade planejada − capacidade total.
+Frações representam clientes equivalentes em volume de serviço, não pessoas fracionadas.
+
+RESULTADOS FINANCEIROS
+Receita de vendas (faturamento): clientes atendidos × assinatura mensal.
+Propaganda: valor informado nas decisões.
+Consultores/vendedores e desenvolvedores (pessoas): indicadores; não são despesas monetárias.
+Salários dos consultores: quantidade de consultores × salário individual.
+Provisão dos consultores: salários × percentual adicional informado.
+Atendimento extra: horas extras × custo estimado por hora.
+Custo direto dos serviços: custos variáveis sobre faturamento + licenças + hospedagem.
+Power BI: maior quantidade de consultores no ano × preço mensal equivalente, em cada mês,
+considerando o compromisso anual. Workspace: consultores e desenvolvedores do mês × preço.
+Pessoal técnico/operacional: desenvolvedores × salário individual × (1 + provisão percentual).
+Despesas administrativas: custo mensal fixo informado, sem repetir pessoal ou ferramentas.
+Total de despesas: soma das contas monetárias acima, sem somar contagens ou subtotais novamente.
+Resultado operacional: faturamento − total de despesas. Prejuízo permanece negativo.
+Margem operacional: resultado / faturamento; sem receita, não é calculada.
+Acumulado: soma dos resultados até o mês. Não representa saldo bancário.
+O demonstrativo apresenta cada mês e total anual. Pessoas: maior quadro no ano, não soma.
+Salários anuais: soma dos 12 meses; com quadro constante, quantidade × salário mensal × 12.
+O detalhamento mostra demanda, capacidade, efeitos e componentes das despesas.
+
+CRITÉRIOS
+Demanda calculada pelos efeitos de preço, propaganda e consultores, com referências
+editáveis. Atendimento limitado à capacidade planejada e às horas disponíveis.
+Cenário de assinaturas recorrentes por 12 meses, independente do cronograma de implantação.
+Resultado operacional antes de tributos, financiamento, depreciação e investimento inicial.
+Receitas avulsas não incluídas. Provisão de pessoal estimada; resultado não é saldo de caixa.
+
+COMO APRESENTAR
+1. Apresente o serviço, o cliente-alvo e a assinatura escolhida.
+2. Mostre as cinco decisões e diferencie consultores de desenvolvedores.
+3. Explique as referências e identifique as hipóteses de produtividade e demanda.
+4. Execute o cenário padrão e mostre faturamento, despesas e resultado operacional.
+5. Compare um cenário alterando preço, divulgação ou equipe; explique capacidade e horas extras.
+6. Apresente os principais custos e os ajustes propostos.
+
+PARÂMETROS-BASE
+receita_base: 65000
+preco_referencia: 1000
+propaganda_referencia: 6000
+consultores_referencia: 2
+horas_consultor: 160
+horas_cliente: 2
+limite_extra: 10
+custo_extra: 42
+custo_servico_pct: 18
+fixos: 1000
+salario_base: 8500
+adicionais_pct: 20
+licenca_bi: 80.2
+workspace: 49
+hospedagem: 129.99
+salario_desenvolvedor: 7000
